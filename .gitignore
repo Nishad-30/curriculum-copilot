@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+temp/
+.github/
+chunks.json
+vectors.npy
+courses.db
+results_baseline.csv
+results_after.csv
+.env
