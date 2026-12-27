@@ -7,7 +7,7 @@ An on-device question answering assistant for the AICTE Model Curriculum for B.T
 - Shows the PDF page and passage it retrieved, or the semester table it used
 - Answers credit totals and comparisons from SQLite, so code does the arithmetic
 - Says "Not found in this document" when the answer is missing
-- Runs on a CPU-only laptop with 8 GB RAM
+- Ran on a CPU-only laptop with 8 GB RAM
 
 ## How it works
 
