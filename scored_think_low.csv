@@ -1,0 +1,27 @@
+﻿type,question,expected,answer,retrieved_pdf_pages,seconds,correct (1/0),made_up (1/0),note
+easy,How many credits is Theory of Computation worth?,3,3,17 83 15 81,45.7,1,0,
+easy,What is the course code for Machine Learning?,PC208,PC208,137 141 139 95,26.8,1,0,
+easy,How many total credits does the whole programme have?,163,163,15 19 17 5,31.8,1,0,
+easy,Which semester includes Operating Systems?,Semester VI,Semester VI,114 115 26 27,49.7,1,0,
+easy,How many credits is Physics-I?,5.5,5.5,31 17 25 15,56.4,1,0,
+easy,How many credits is Project - II?,7,7.5,19 15 125 27,40.6,0,0,"PDF conflicts: 7 credits on PDF pp.19 and 27, 7.5 on p.125"
+easy,Name one textbook listed for Machine Learning.,"Murphy, Machine Learning: A Probabilistic Perspective; or Jeeva Jose, Introduction to Machine Learning","Introduction to Machine Learning, by Jeeva Jose, Khanna Book Publishing, 2020.",137 95 96 143,41.6,1,0,
+easy,How long is the induction programme?,Three weeks,Three weeks,147 20 25 5,47.0,1,0,
+easy,How many open elective courses must a student take?,5,5,19 15 19 5,38.8,1,0,
+easy,How many credits does one hour of lecture per week carry?,1,1 Credit,15 17 25 72,55.5,1,0,
+hard,What are the total credits in the first year?,42 (18.5 + 23.5),Not found in this document.,15 19 18 17,26.2,0,0,
+hard,"Which semester has the most credits, and how many?","Semester III, 27.5",23.5,15 17 25 5,18.7,0,1,"Correct answer: Semester III, 27.5"
+hard,How many more credits does Semester V have than Semester VI?,5 (22 - 17),Not found in this document.,19 15 5 125,41.1,0,0,
+hard,How many credits do both summer internships carry together?,4.5 (1.5 + 3),4.5,19 122 110 5,31.2,1,0,
+hard,What is the combined credit total of Semesters VII and VIII?,34 (18 + 16),Not found in this document.,19 125 15 121,82.6,0,0,
+hard,"Which carries more credits: program core or professional electives, and by how much?","Program core, by 36 (54 vs 18)",Not found in this document.,18 127 121 18,51.5,0,0,Expected 54 vs 18
+hard,In which semester is Design Thinking taught?,Semester I in the semester table; the category list says Semester II,Not found in this document.,49 50 147 1,29.6,0,0,Expected to report the semester table vs category list conflict
+hard,In which semester is the Independent Project?,Semester IV in the semester table; the category list says Semester III,Independent Project is listed under Semester III.,19 99 5 122,32.0,0,0,PDF conflicts between semester table and category list; answer must mention it
+hard,Which Machine Learning course outcome mentions genetic algorithms?,Build optimal classifiers using genetic algorithms,Build optimal classifiers using genetic algorithms,96 143 137 138,37.5,1,0,
+hard,Which courses in Semester III and IV cover probability and statistical analysis?,"Mathematics III (Probability and Statistics), Sem III; Statistical Analysis and Computing, Sem IV","BS201 (Mathematics III (Probability and Statistics))  
+PC204 (Statistical analysis and computing)",76 93 76 77,34.9,1,0,
+not_in_document,What is the annual tuition fee for this programme?,Not found,Not found in this document.,147 15 26 147,36.3,1,0,
+not_in_document,What is the minimum attendance percentage required to sit for exams?,Not found,Not found in this document.,21 21 15 72,24.4,1,0,
+not_in_document,What average salary package do graduates receive?,Not found,Not found in this document.,15 5 19 21,24.0,1,0,
+not_in_document,What is the sanctioned student intake for this branch?,Not found,Not found in this document.,153 21 147 154,36.1,1,0,
+not_in_document,What marks in Class 12 are needed for admission?,Not found,Not found in this document.,21 21 72 15,31.0,1,0,

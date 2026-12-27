@@ -1,0 +1,53 @@
+semester,code,title,credits,pdf_page
+1,BS101,Physics-I,5.5,25
+1,BS103,Mathematics-I,4,25
+1,ES101,Basic Electrical Engineering,5,25
+1,ES103,Engineering Graphics & Design,3,25
+1,AU101,Sports and Yoga,0,25
+1,HS104,Design Thinking,1,25
+2,BS102,Chemistry-I,5.5,25
+2,BS104,Mathematics-II (Mathematical foundation of Data Science),4,25
+2,ES102,Programming for Problem Solving,5,25
+2,HS102,English,3,25
+2,ES104,Workshop/Manufacturing Practices,3,25
+2,HSMC(H-102),Universal Human Values-II: Understanding Harmony And Ethical Human Conduct,3,25
+3,HS201,Effective Technical Communication,3,25
+3,BS201,Mathematics-III (Probability and Statistics),4,25
+3,ES201,Applied Digital Logic Design,3,25
+3,ES203,Introduction to Data Structures and Algorithms,3,25
+3,PC201,Discrete Mathematics,3,25
+3,PC203,Digital Signal Processing,3,25
+3,PC205,Theory of Computation,3,25
+3,PC207,Computer Organization and Design,3,25
+3,PC209,Lab on Software tools and Techniques,2.5,25
+4,AU202,Environmental Science,0,26
+4,PC202,Introduction to Artificial Intelligence,3,26
+4,PC204,Statistical Analysis and Computing,4,26
+4,PC206,Introduction to Data Analytics and Visualization,4,26
+4,PC208,Machine Learning,3,26
+4,PC210,Architectures for Management of Large Datasets,3,26
+4,HS202,Engineering Economics,2,26
+4,EEC202,Independent Project,1.5,26
+5,PC301,Programming with Large datasets lab,2.5,26
+5,PC303,Introduction to IoT and Embedded Computing,4.5,26
+5,PC305,Applied AI,4.5,26
+5,XXNNN,Professional Elective-I,3,26
+5,XXNNN,Open Elective-I,3,26
+5,HS301,Entrepreneurship and Startups,3,26
+5,AU301,Indian Constitution,0,26
+5,EEC301,Summer Internship-I,1.5,26
+6,PC302,Data and Internet Security,3,27
+6,PC304,Operating Systems,4,27
+6,PC306,Computer Networks,4,27
+6,XXNNN,Professional Elective-II,3,27
+6,XXNNN,Open Elective-II,3,27
+7,XXNNN,Professional Elective-III,3,27
+7,XXNNN,Professional Elective-IV,3,27
+7,XXNNN,Open Elective-III,3,27
+7,XXNNN,Open Elective-IV,3,27
+7,EEC401,Project-I,3,27
+7,EEC403,Summer Internship-II,3,27
+8,XXNNN,Professional Elective-V,3,27
+8,XXNNN,Professional Elective-VI,3,27
+8,XXNNN,Open Elective-V,3,27
+8,EEC402,Project-II,7,27

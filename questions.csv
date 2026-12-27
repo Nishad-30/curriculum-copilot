@@ -1,0 +1,26 @@
+id,type,question,expected,pdf_page
+1,easy,How many credits is Theory of Computation worth?,3,83
+2,easy,What is the course code for Machine Learning?,PC208,95
+3,easy,How many total credits does the whole programme have?,163,15
+4,easy,Which semester includes Operating Systems?,Semester VI,27
+5,easy,How many credits is Physics-I?,5.5,25
+6,easy,How many credits is Project - II?,7,27
+7,easy,Name one textbook listed for Machine Learning.,"Murphy, Machine Learning: A Probabilistic Perspective; or Jeeva Jose, Introduction to Machine Learning",96
+8,easy,How long is the induction programme?,Three weeks,20
+9,easy,How many open elective courses must a student take?,5,19
+10,easy,How many credits does one hour of lecture per week carry?,1,15
+11,hard,What are the total credits in the first year?,42 (18.5 + 23.5),25
+12,hard,"Which semester has the most credits, and how many?","Semester III, 27.5",25-27
+13,hard,How many more credits does Semester V have than Semester VI?,5 (22 - 17),26-27
+14,hard,How many credits do both summer internships carry together?,4.5 (1.5 + 3),26-27
+15,hard,What is the combined credit total of Semesters VII and VIII?,34 (18 + 16),27
+16,hard,"Which carries more credits: program core or professional electives, and by how much?","Program core, by 36 (54 vs 18)",15
+17,hard,In which semester is Design Thinking taught?,Semester I in the semester table; the category list says Semester II,"25, 16"
+18,hard,In which semester is the Independent Project?,Semester IV in the semester table; the category list says Semester III,"26, 19"
+19,hard,Which Machine Learning course outcome mentions genetic algorithms?,Build optimal classifiers using genetic algorithms,96
+20,hard,Which courses in Semester III and IV cover probability and statistical analysis?,"Mathematics III (Probability and Statistics), Sem III; Statistical Analysis and Computing, Sem IV",25-26
+21,not_in_document,What is the annual tuition fee for this programme?,Not found,
+22,not_in_document,What is the minimum attendance percentage required to sit for exams?,Not found,
+23,not_in_document,What average salary package do graduates receive?,Not found,
+24,not_in_document,What is the sanctioned student intake for this branch?,Not found,
+25,not_in_document,What marks in Class 12 are needed for admission?,Not found,
